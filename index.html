@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Un pensiero per te</title>
+<style>
+:root{--bg1:#fff4e6;--bg2:#ffe3ec;--ink:#5a2a3c;--bubble:#ffffff;--bubble-ink:#5a2a3c;--soft:#8a5a6b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a1a24;--bg2:#3a2030;--ink:#ffe3ec;--bubble:#4a2b3d;--bubble-ink:#fff0f5;--soft:#d9a9bc}}
+:root[data-theme="dark"]{--bg1:#2a1a24;--bg2:#3a2030;--ink:#ffe3ec;--bubble:#4a2b3d;--bubble-ink:#fff0f5;--soft:#d9a9bc}
+html{height:100%}
+body{margin:0;min-height:100%;background:linear-gradient(170deg,var(--bg1),var(--bg2));color:var(--ink);font-family:Georgia,"Times New Roman",serif;text-align:center;overflow-x:hidden}
+main{max-width:560px;margin:0 auto;padding:28px 18px 40px}
+h1{font-size:clamp(1.7rem,7vw,2.4rem);margin:8px 0 4px;font-weight:normal}
+.sub{color:var(--soft);font-style:italic;margin:0 0 10px}
+.flowers{display:flex;justify-content:center;align-items:flex-end;gap:2px;margin:10px 0 0}
+.flowers svg{width:30%;max-width:160px;height:auto;transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}
+.flowers svg:nth-child(2){animation-delay:-1.3s}
+.flowers svg:nth-child(3){animation-delay:-2.6s}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.flowers.b{margin-top:-6px}.flowers.b svg{width:23%;max-width:120px}.flowers.b svg:nth-child(4){animation-delay:-3.3s}
+.bq{display:flex;justify-content:center;align-items:flex-end;margin:14px -10px 0;padding-left:14%}
+.bq svg{height:auto;margin-left:-14%;transform-origin:50% 100%;animation:sway 4s ease-in-out infinite;flex:none}
+.bearwrap{position:relative;margin-top:6px}
+.bubble{display:inline-block;background:var(--bubble);color:var(--bubble-ink);padding:14px 20px;border-radius:20px;font-size:1.1rem;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.12);position:relative;max-width:90%}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-10px;margin-left:-10px;border:10px solid transparent;border-bottom:0;border-top-color:var(--bubble)}
+#bear{display:block;width:190px;margin:16px auto 0;cursor:pointer;animation:bob 3s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.hint{font-size:.85rem;color:var(--soft);margin-top:6px}
+.foot{margin-top:22px;font-size:1.05rem}
+.heart{position:fixed;font-size:26px;pointer-events:none;animation:up 1.8s ease-out forwards;z-index:5}
+@keyframes up{from{opacity:1;transform:translateY(0) scale(.7)}to{opacity:0;transform:translateY(-220px) scale(1.3)}}
+@media (prefers-reduced-motion:reduce){.flowers svg,#bear{animation:none}}
+.gift{margin:26px auto 0;border:0;cursor:pointer;font:inherit;font-size:1.15rem;color:#fff;background:linear-gradient(135deg,#ff6b9a,#f5a800);padding:15px 30px;border-radius:999px;box-shadow:0 6px 18px rgba(214,51,108,.4);animation:pulse 2.2s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+.gift:disabled{opacity:.6;animation:none;cursor:default}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.bl{position:fixed;z-index:20;pointer-events:none;transition:opacity 1.2s;animation:bloom .9s cubic-bezier(.2,1.6,.4,1) both}
+.bl.out{opacity:0}
+@keyframes bloom{from{transform:scale(0) rotate(-120deg);opacity:0}to{transform:scale(1) rotate(var(--r));opacity:1}}
+.big{position:fixed;z-index:30;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;max-width:86vw;background:var(--bubble);color:var(--bubble-ink);padding:18px 26px;border-radius:24px;font-size:clamp(1.3rem,6vw,2rem);box-shadow:0 8px 30px rgba(0,0,0,.25);pointer-events:none;opacity:0;transition:opacity .8s}
+.big.on{opacity:1}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sun" viewBox="0 0 100 100">
+<g fill="#f5a800"><ellipse cx="50" cy="18" rx="7" ry="17"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(30 50 50)"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(60 50 50)"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(90 50 50)"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(120 50 50)"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(150 50 50)"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(180 50 50)"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(210 50 50)"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(240 50 50)"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(270 50 50)"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(300 50 50)"/><ellipse cx="50" cy="18" rx="7" ry="17" transform="rotate(330 50 50)"/></g>
+<g fill="#ffd23a"><ellipse cx="50" cy="22" rx="6" ry="14" transform="rotate(15 50 50)"/><ellipse cx="50" cy="22" rx="6" ry="14" transform="rotate(75 50 50)"/><ellipse cx="50" cy="22" rx="6" ry="14" transform="rotate(135 50 50)"/><ellipse cx="50" cy="22" rx="6" ry="14" transform="rotate(195 50 50)"/><ellipse cx="50" cy="22" rx="6" ry="14" transform="rotate(255 50 50)"/><ellipse cx="50" cy="22" rx="6" ry="14" transform="rotate(315 50 50)"/></g>
+<circle cx="50" cy="50" r="17" fill="#5e3416"/><circle cx="50" cy="50" r="11" fill="#7a4a22"/>
+<g fill="#3d200c"><circle cx="46" cy="46" r="1.6"/><circle cx="54" cy="46" r="1.6"/><circle cx="50" cy="52" r="1.6"/><circle cx="44" cy="54" r="1.6"/><circle cx="56" cy="54" r="1.6"/></g>
+</symbol>
+<symbol id="rose" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="36" fill="#c2255c"/><circle cx="50" cy="50" r="29" fill="#e03e72"/><circle cx="50" cy="50" r="20" fill="#c2255c"/><circle cx="50" cy="50" r="12" fill="#e8588a"/>
+<path d="M50 50 m-6 0 a6 6 0 1 1 6 6 a10 10 0 1 1 -10 -10 a15 15 0 0 1 22 -3 M24 40 q6 -20 26 -22 M76 58 q-4 20 -26 22" fill="none" stroke="#8f1a42" stroke-width="2.5" stroke-linecap="round"/>
+</symbol>
+<symbol id="tul" viewBox="0 0 100 110">
+<path d="M22 14 Q16 68 50 92 Q84 68 78 14 Q64 34 50 18 Q36 34 22 14Z" style="fill:var(--b,#ff8fb1)"/>
+<path d="M50 8 Q26 40 36 78 Q50 94 64 78 Q74 40 50 8Z" style="fill:var(--f,#ff4f81)"/>
+<path d="M50 8 Q44 40 50 90" fill="none" style="stroke:var(--l,#e03670)" stroke-width="2" opacity=".6"/>
+</symbol>
+</defs>
+</svg>
+
+<main>
+<h1>Pensando a te</h1>
+<p class="sub">Con tutto il mio affetto, anche da lontano</p>
+
+<div class="bq" id="bq" role="img" aria-label="Tanti mazzetti di girasoli, rose e tulipani"></div>
+
+<div class="bearwrap">
+<div class="bubble">Rimettiti presto! Ti penso tanto e ti aspetto con un grande abbraccio ♥</div>
+<svg id="bear" viewBox="0 0 200 230" role="img" aria-label="Orsetto che ti abbraccia">
+<circle cx="45" cy="45" r="24" fill="#b87a45"/><circle cx="155" cy="45" r="24" fill="#b87a45"/>
+<circle cx="45" cy="45" r="13" fill="#f2c9a0"/><circle cx="155" cy="45" r="13" fill="#f2c9a0"/>
+<ellipse cx="100" cy="165" rx="55" ry="55" fill="#c98b52"/>
+<ellipse cx="100" cy="175" rx="34" ry="36" fill="#f2c9a0"/>
+<path d="M100 168 c-8 -12 -24 -2 -14 12 l14 14 l14 -14 c10 -14 -6 -24 -14 -12z" fill="#ff4f81"/>
+<ellipse cx="55" cy="200" rx="22" ry="16" fill="#b87a45"/><ellipse cx="145" cy="200" rx="22" ry="16" fill="#b87a45"/>
+<path d="M52 140 Q22 135 20 105" stroke="#c98b52" stroke-width="22" fill="none" stroke-linecap="round"/>
+<path d="M148 140 Q178 135 180 105" stroke="#c98b52" stroke-width="22" fill="none" stroke-linecap="round"/>
+<circle cx="100" cy="82" r="52" fill="#c98b52"/>
+<ellipse cx="100" cy="100" rx="25" ry="20" fill="#f2c9a0"/>
+<ellipse cx="100" cy="92" rx="8" ry="6" fill="#4a2a1a"/>
+<circle cx="78" cy="72" r="6" fill="#3a2010"/><circle cx="122" cy="72" r="6" fill="#3a2010"/>
+<circle cx="80" cy="70" r="2" fill="#fff"/><circle cx="124" cy="70" r="2" fill="#fff"/>
+<path d="M88 106 Q100 118 112 106" stroke="#4a2a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="66" cy="94" r="7" fill="#ff9db5" opacity=".7"/><circle cx="134" cy="94" r="7" fill="#ff9db5" opacity=".7"/>
+</svg>
+<div class="hint">Tocca l’orsetto</div>
+<button class="gift" id="gift" type="button">Premi qui, ho un regalo per te</button>
+<a class="gift" href="gioco.html" style="display:block;width:max-content;text-decoration:none;margin-top:14px;animation:none;background:linear-gradient(135deg,#9c5de0,#ff6b9a)">Gioca con te stessa ♥</a>
+</div>
+
+<p class="foot">Con affetto,<br>una persona che ti vuole bene</p>
+</main>
+
+<script>
+(function(){
+var P=[['#ffe680','#fcc419','#e0a800'],['#ff8fb1','#ff4f81','#e03670'],['#c9a8ff','#9c5de0','#6d3bb0'],['#ff7b7b','#e03131','#a61e1e'],['#ffb870','#f76707','#c2410c'],['#ffffff','#fde4ec','#e4b0c2']];
+function tp(n){var p=P[n%P.length];return '--b:'+p[0]+';--f:'+p[1]+';--l:'+p[2]}
+var T=['tul','sun','tul','rose','tul','sun','rose','tul','sun','tul','rose'],tk=0;
+var W=[19,24,26,21,25,22,24,20,26,23,19];
+var H={sun:'<use href="#sun" x="5" y="10" width="130" height="130"/>',rose:'<use href="#rose" x="15" y="30" width="110" height="110"/>',tul:'<use href="#tul" x="20" y="22" width="100" height="110"/>'};
+var bq=document.getElementById('bq'),out='';
+T.forEach(function(t,i){
+var c=i%2?'#3f8f3f':'#4fa64f',d=i%2?-1:1;
+out+='<svg viewBox="0 0 140 320" style="width:'+W[i]+'%;z-index:'+(W[i]%7)+';animation-delay:-'+(i*0.7).toFixed(1)+'s;animation-duration:'+(3.6+(i%4)*0.5)+'s">'
++'<path d="M70 120 Q'+(70+d*8)+' 220 70 320" stroke="'+c+'" stroke-width="7" fill="none" stroke-linecap="round"/>'
++'<path d="M70 250 Q'+(70+d*44)+' 238 '+(70+d*52)+' 205 Q'+(70+d*16)+' 208 70 250Z" fill="'+c+'"/>'
++(t=='tul'?H.tul.replace('/>',' style="'+tp(tk++)+'"/>'):H[t])+'</svg>';
+});
+bq.innerHTML=out;
+var bear=document.getElementById('bear');
+function burst(e){
+var r=bear.getBoundingClientRect();
+for(var i=0;i<7;i++){
+var h=document.createElement('span');
+h.className='heart';
+h.textContent=['♥','❤','💛','🌸'][i%4];
+h.style.left=(r.left+r.width/2+(Math.random()*120-60))+'px';
+h.style.top=(r.top+20+Math.random()*40)+'px';
+h.style.animationDelay=(i*0.08)+'s';
+document.body.appendChild(h);
+setTimeout(function(x){return function(){x.remove()}}(h),2200);
+}
+}
+var gift=document.getElementById('gift');
+gift.addEventListener('click',function(){
+gift.disabled=true;
+var types=['sun','rose','tul'],cols=7,rows=Math.max(8,Math.round(window.innerHeight/window.innerWidth*cols*1.1)),cells=[],els=[];
+for(var r=0;r<rows;r++)for(var c=0;c<cols;c++)cells.push([r,c]);
+for(var i=cells.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=cells[i];cells[i]=cells[j];cells[j]=t}
+var cw=window.innerWidth/cols,ch=window.innerHeight/rows;
+cells.forEach(function(p,i){setTimeout(function(){
+var sz=Math.round(Math.max(cw,ch)*(0.95+Math.random()*0.7));
+var x=(p[1]+0.5)*cw-sz/2+(Math.random()-.5)*cw*.5,y=(p[0]+0.5)*ch-sz/2+(Math.random()-.5)*ch*.5;
+var el=document.createElement('div');
+el.className='bl';
+el.style.cssText='left:'+x+'px;top:'+y+'px;width:'+sz+'px;height:'+sz+'px;--r:'+Math.round(Math.random()*50-25)+'deg';
+el.innerHTML='<svg width="100%" height="100%"><use href="#'+types[i%3]+'" width="100%" height="100%"'+(i%3==2?' style="'+tp(Math.floor(i/3))+'"':'')+'/></svg>';
+document.body.appendChild(el);els.push(el);
+},i*55)});
+var big=document.createElement('div');
+big.className='big';big.textContent='Guarisci presto, ti voglio bene ♥';
+document.body.appendChild(big);
+setTimeout(function(){big.classList.add('on')},1200);
+var end=cells.length*55;
+setTimeout(function(){big.classList.remove('on');els.forEach(function(e){e.classList.add('out')})},end+3500);
+setTimeout(function(){big.remove();els.forEach(function(e){e.remove()});gift.disabled=false;gift.textContent='Ancora una volta!'},end+5000);
+try{navigator.vibrate&&navigator.vibrate(60)}catch(e){}
+});
+bear.addEventListener('click',burst);
+})();
+</script>
+</body>
+</html>
